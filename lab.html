@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if (location.host === 'ycharankrishna.github.io' && /^\/website(\/|$)/i.test(location.pathname)) location.replace(location.href.replace(/\/website\/?/i, '/'));</script>
+<title>Try it | Charan Krishna</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Five small hardware demos in the browser: a Verilog multiplier, a hunt for a hidden fault, UART, SPI and I2C, a network-on-chip, and a spiking neural network.">
+<meta name="theme-color" content="#050506">
+<link rel="canonical" href="https://ycharankrishna.github.io/lab.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Try it | Charan Krishna">
+<meta property="og:description" content="Five small hardware demos in the browser: a Verilog multiplier, a hunt for a hidden fault, UART, SPI and I2C, a network-on-chip, and a spiking neural network.">
+<meta property="og:url" content="https://ycharankrishna.github.io/lab.html">
+<meta property="og:image" content="https://ycharankrishna.github.io/assets/articles/multiplier.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@view-transition { navigation: auto; }</style>
+<script>{ const h = document.documentElement, same = () => { let s = ''; try { s = sessionStorage.same || ''; sessionStorage.removeItem('same'); } catch {} const [x, y, on] = s.split(','); h.classList.toggle('same', !!s); h.classList.toggle('onward', !!on); if (s) { h.style.setProperty('--px', x); h.style.setProperty('--py', y); } }; let first = true; same(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('rise');
+addEventListener('pagereveal', e => { const v = e.viewTransition; if (v) for (const p of [v.ready, v.finished, v.updateCallbackDone]) p.catch(() => {}); if (!first) same(); first = false; }); }</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="inner lab">
+<a class="skip" href="#main">Skip to content</a>
+<header id="bar" class="on">
+  <a class="me" href="index.html">Yellapragada Charan Krishna</a>
+  <nav id="menu" aria-label="Main"><a href="index.html#experience">Experience</a><a href="index.html#projects">Projects</a><a href="lab.html" aria-current=page>Try it</a><a href="articles.html">Articles</a><a href="index.html#publications">Publications</a><a href="index.html#skills">Skills</a><button id="sound" type="button" aria-pressed="false">Sound off</button><a class="btn" href="index.html#contact">Say hello</a></nav>
+  <button id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+<main id="main"><div class="top"><h1>Please, try it yourself.</h1><p class="who">Five small demos, made for this website. Everything runs in your browser, and nothing you type or draw is sent anywhere.</p></div>
+<section class="wide" id="multiplier"><h2>Run Verilog in your browser</h2><p class="intro">Type two numbers. A small multiplier, written in Verilog and turned into real gates, works out the answer while you watch. <a href="articles/multiplier.html">How it multiplies</a></p><div data-demo="multiplier" id="demo-multiplier"><noscript>This demo needs JavaScript.</noscript></div></section><section class="wide" id="bug"><h2>Catch the bug</h2><p class="intro">Break any gate of that same multiplier. Random tests then look for the fault, while a map shows which numbers they have tried. <a href="articles/coverage.html">What coverage can tell you</a></p><div data-demo="bug" id="demo-bug"><noscript>This demo needs JavaScript.</noscript></div></section><section class="wide" id="buses"><h2>Send a letter from chip to chip</h2><p class="intro">Pick a letter and a protocol, and follow every bit along the wire. <a href="articles/buses.html">How the three protocols differ</a></p><div data-demo="buses" id="demo-buses"><noscript>This demo needs JavaScript.</noscript></div></section><section class="wide" id="noc"><h2>Block a path</h2><p class="intro">Packets cross a network of routers. Close a few paths and see them find another way. <a href="articles/noc.html">How routers choose</a></p><div data-demo="noc" id="demo-noc"><noscript>This demo needs JavaScript.</noscript></div></section><section class="wide" id="digits"><h2>Draw a digit</h2><p class="intro">A spiking neural network reads your handwriting. Each flash is one neuron firing. <a href="articles/events.html">Why it needs no time steps</a></p><div data-demo="digits" id="demo-digits"><noscript>This demo needs JavaScript.</noscript></div></section></main>
+<footer><span>© 2026 Yellapragada Charan Krishna. Thank you for visiting.</span><a href="index.html">Back to the home page</a></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/sound.js"></script><script src="js/site.js"></script><script src="js/kit.js"></script><script src="js/data/mul8.js"></script><script src="js/gates.js"></script><script src="js/demo-multiplier.js"></script><script src="js/data/faults.js"></script><script src="js/demo-bug.js"></script><script src="js/demo-buses.js"></script><script src="js/demo-noc.js"></script><script src="js/data/digits.js"></script><script src="js/spikes.js"></script><script src="js/demo-digits.js"></script>
+</body>
+</html>
